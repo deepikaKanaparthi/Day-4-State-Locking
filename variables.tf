@@ -20,4 +20,25 @@ variable "tags" {
   type = string
   default = ""
 }
+variable "vpc_cidr" {
+  description = "cidr block of the vpc"
+  type = string
+  default = ""
+}
+variable "subnet_cidr" {
+  description = "cidr block of the subnet"
+  type = string
+  default = ""
+}
+variable "tags_vpc" {
+  description = "tags of the vpc"
+  type = string
+  default = ""
+}
+variable "tags_subnet" {
+  description = "tags of the subnet"
+  type = string
+  default = ""
+}
+
 
